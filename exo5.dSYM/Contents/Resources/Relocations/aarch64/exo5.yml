@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/adel/Documents/ESGI/Algo/exo5'
+relocations:     []
+...
